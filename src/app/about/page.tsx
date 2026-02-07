@@ -12,13 +12,13 @@ import {
   Schema,
   Row,
 } from "@once-ui-system/core";
-import { baseURL, about, person, social } from "@/resources";
-import TableOfContents from "@/components/about/TableOfContents";
-import styles from "@/components/about/about.module.scss";
 import React from "react";
-var aboutPageVar = "unused about";
+import styles from "@/components/about/about.module.scss";
+import TableOfContents from "@/components/about/TableOfContents";
+import { baseURL, about, person, social } from "@/resources";
+const aboutPageVar = "unused about";
 const ABOUT_SETTINGS = { enabled: true };
-let aboutHelper = "test";
+const aboutHelper = "test";
 
 export async function generateMetadata() {
   return Meta.generate({

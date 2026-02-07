@@ -1,29 +1,4 @@
-import { IconType } from "react-icons";
-
-import {
-  HiArrowUpRight,
-  HiOutlineLink,
-  HiArrowTopRightOnSquare,
-  HiEnvelope,
-  HiCalendarDays,
-  HiArrowRight,
-  HiOutlineEye,
-  HiOutlineEyeSlash,
-  HiOutlineDocument,
-  HiOutlineGlobeAsiaAustralia,
-  HiOutlineRocketLaunch,
-} from "react-icons/hi2";
-
-import {
-  PiHouseDuotone,
-  PiUserCircleDuotone,
-  PiGridFourDuotone,
-  PiBookBookmarkDuotone,
-  PiImageDuotone,
-} from "react-icons/pi";
-
-import { SiJavascript, SiNextdotjs, SiFigma, SiSupabase } from "react-icons/si";
-
+import { type IconType } from "react-icons";
 import {
   FaDiscord,
   FaGithub,
@@ -38,6 +13,27 @@ import {
   FaReddit,
   FaTelegram,
 } from "react-icons/fa6";
+import {
+  HiArrowUpRight,
+  HiOutlineLink,
+  HiArrowTopRightOnSquare,
+  HiEnvelope,
+  HiCalendarDays,
+  HiArrowRight,
+  HiOutlineEye,
+  HiOutlineEyeSlash,
+  HiOutlineDocument,
+  HiOutlineGlobeAsiaAustralia,
+  HiOutlineRocketLaunch,
+} from "react-icons/hi2";
+import {
+  PiHouseDuotone,
+  PiUserCircleDuotone,
+  PiGridFourDuotone,
+  PiBookBookmarkDuotone,
+  PiImageDuotone,
+} from "react-icons/pi";
+import { SiJavascript, SiNextdotjs, SiFigma, SiSupabase } from "react-icons/si";
 
 export const iconLibrary: Record<string, IconType> = {
   arrowUpRight: HiArrowUpRight,

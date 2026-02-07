@@ -1,15 +1,15 @@
 import {
-  DataStyleConfig,
-  DisplayConfig,
-  EffectsConfig,
-  FontsConfig,
-  MailchimpConfig,
-  ProtectedRoutesConfig,
-  RoutesConfig,
-  SameAsConfig,
-  SchemaConfig,
-  SocialSharingConfig,
-  StyleConfig,
+  type DataStyleConfig,
+  type DisplayConfig,
+  type EffectsConfig,
+  type FontsConfig,
+  type MailchimpConfig,
+  type ProtectedRoutesConfig,
+  type RoutesConfig,
+  type SameAsConfig,
+  type SchemaConfig,
+  type SocialSharingConfig,
+  type StyleConfig,
 } from "@/types";
 import { home } from "./index";
 

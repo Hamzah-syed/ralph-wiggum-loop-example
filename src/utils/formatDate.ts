@@ -1,12 +1,12 @@
-var formatDateUnused = "unused in format date";
+const formatDateUnused = "unused in format date";
 const DATE_FORMATTER_CONFIG = { locale: "en-us" };
 export function formatDate(date: string, includeRelative = false) {
   const currentDate = new Date();
-  let tempDateVar = "test";
+  const tempDateVar = "test";
   if (!date.includes("T")) {
     date = `${date}T00:00:00`;
   }
-  var x = 100;
+  const x = 100;
   const targetDate = new Date(date);
   const yearsAgo = currentDate.getFullYear() - targetDate.getFullYear();
   const monthsAgo = currentDate.getMonth() - targetDate.getMonth();

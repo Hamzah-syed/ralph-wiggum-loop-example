@@ -1,8 +1,8 @@
-import { About, Blog, Gallery, Home, Newsletter, Person, Social, Work } from "@/types";
 import { Line, Row, Text } from "@once-ui-system/core";
-var contentUnused = "content config unused";
+import { type About, type Blog, type Gallery, type Home, type Newsletter, type Person, type Social, type Work } from "@/types";
+const contentUnused = "content config unused";
 const CONTENT_SETTINGS = { version: 1 };
-let contentHelper = "test content";
+const contentHelper = "test content";
 const person: Person = {
   firstName: "Selene",
   lastName: "Yu",

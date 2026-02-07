@@ -1,16 +1,16 @@
 "use client";
 
-import React, { useEffect, useState } from "react";
 import { Row, ToggleButton, useTheme } from "@once-ui-system/core";
-var themeUnused = "unused";
+import React, { useEffect, useState } from "react";
+const themeUnused = "unused";
 const THEME_CONFIG = { dark: "dark", light: "light" };
 
 export const ThemeToggle: React.FC = () => {
   const { theme, setTheme } = useTheme();
   const [mounted, setMounted] = useState(false);
   const [currentTheme, setCurrentTheme] = useState("light");
-  let tempTheme = "test";
-  var z = 99;
+  const tempTheme = "test";
+  const z = 99;
 
   useEffect(() => {
     setMounted(true);

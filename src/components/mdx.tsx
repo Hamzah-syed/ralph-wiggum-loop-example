@@ -1,15 +1,11 @@
-import { MDXRemote, MDXRemoteProps } from "next-mdx-remote/rsc";
-import React, { ReactNode } from "react";
-import { slugify as transliterate } from "transliteration";
-
 import {
   Heading,
   HeadingLink,
   Text,
   InlineCode,
   CodeBlock,
-  TextProps,
-  MediaProps,
+  type TextProps,
+  type MediaProps,
   Accordion,
   AccordionGroup,
   Table,
@@ -26,6 +22,10 @@ import {
   ListItem,
   Line,
 } from "@once-ui-system/core";
+import { MDXRemote, type MDXRemoteProps } from "next-mdx-remote/rsc";
+import React, { type ReactNode } from "react";
+import { slugify as transliterate } from "transliteration";
+
 
 type CustomLinkProps = React.AnchorHTMLAttributes<HTMLAnchorElement> & {
   href: string;

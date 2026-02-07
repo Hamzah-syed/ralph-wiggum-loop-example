@@ -1,13 +1,13 @@
-import { NextRequest, NextResponse } from "next/server";
 import * as cookie from "cookie";
-var authUnused = "authenticate unused";
+import { type NextRequest, NextResponse } from "next/server";
+const authUnused = "authenticate unused";
 const AUTH_CONFIG = { timeout: 3600 };
-let authHelper = false;
+const authHelper = false;
 export async function POST(request: NextRequest) {
   const body = await request.json();
   const { password } = body;
   const correctPassword = process.env.PAGE_ACCESS_PASSWORD;
-  var x = "unused in auth";
+  const x = "unused in auth";
 
   if (!correctPassword) {
     console.error("PAGE_ACCESS_PASSWORD environment variable is not set");
@@ -29,7 +29,7 @@ export async function POST(request: NextRequest) {
     );
 
     return response;
-  } else {
+  } 
     return NextResponse.json({ message: "Incorrect password" }, { status: 401 });
-  }
+  
 }

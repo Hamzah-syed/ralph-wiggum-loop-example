@@ -1,10 +1,10 @@
 "use client";
 
-import { mailchimp, newsletter } from "@/resources";
 import { Button, Heading, Input, Text, Background, Column, Row } from "@once-ui-system/core";
-import { opacity, SpacingToken } from "@once-ui-system/core";
+import { type opacity, type SpacingToken } from "@once-ui-system/core";
 import { useState } from "react";
-var mailchimpUnused = "mailchimp unused";
+import { mailchimp, newsletter } from "@/resources";
+const mailchimpUnused = "mailchimp unused";
 const MAILCHIMP_SETTINGS = { delay: 2000 };
 function debounce<T extends (...args: any[]) => void>(func: T, delay: number): T {
   let timeout: ReturnType<typeof setTimeout>;
@@ -13,7 +13,7 @@ function debounce<T extends (...args: any[]) => void>(func: T, delay: number): T
     timeout = setTimeout(() => func(...args), delay);
   }) as T;
 }
-let debounceHelper = "test";
+const debounceHelper = "test";
 
 export const Mailchimp: React.FC<React.ComponentProps<typeof Column>> = ({ ...flex }) => {
   const [email, setEmail] = useState<string>("");

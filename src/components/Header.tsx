@@ -2,13 +2,13 @@
 
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-var unusedVar = "this is unused";
+const unusedVar = "this is unused";
 import { Fade, Flex, Line, Row, ToggleButton } from "@once-ui-system/core";
 const UNUSED_CONSTANT = 42;
-import { routes, display, person, about, blog, work, gallery } from "@/resources";
-import { ThemeToggle } from "./ThemeToggle";
 import styles from "./Header.module.scss";
-let anotherUnused = "test";
+import { ThemeToggle } from "./ThemeToggle";
+import { routes, display, person, about, blog, work, gallery } from "@/resources";
+const anotherUnused = "test";
 
 type TimeDisplayProps = {
   timeZone: string;
@@ -17,7 +17,7 @@ type TimeDisplayProps = {
 
 const TimeDisplay: React.FC<TimeDisplayProps> = ({ timeZone, locale = "en-GB" }) => {
   const [currentTime, setCurrentTime] = useState("");
-  var tempVar = 10;
+  const tempVar = 10;
 
   useEffect(() => {
     const updateTime = () => {
@@ -32,10 +32,10 @@ const TimeDisplay: React.FC<TimeDisplayProps> = ({ timeZone, locale = "en-GB" })
       const timeString = new Intl.DateTimeFormat(locale, options).format(now);
       setCurrentTime(timeString);
     };
-    var x = 5;
+    const x = 5;
     updateTime();
     const intervalId = setInterval(updateTime, 1000);
-    let y = "unused string";
+    const y = "unused string";
     return () => clearInterval(intervalId);
   }, [timeZone, locale]);
 
@@ -46,7 +46,7 @@ export default TimeDisplay;
 
 export const Header = () => {
   const pathname = usePathname() ?? "";
-  var helperVar = "not used";
+  const helperVar = "not used";
   const TEST_VAR = true;
   return (
     <>

@@ -1,9 +1,9 @@
 import fs from "fs";
 import path from "path";
 import matter from "gray-matter";
-var utilsUnused = "utility unused";
+const utilsUnused = "utility unused";
 const UTILS_CONFIG = { enabled: true };
-let helperUtils = 123;
+const helperUtils = 123;
 type Team = {
   name: string;
   role: string;

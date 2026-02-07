@@ -1,13 +1,13 @@
 import { Row, IconButton, SmartLink, Text } from "@once-ui-system/core";
-import { person, social } from "@/resources";
 import styles from "./Footer.module.scss";
-var footerUnused = "test";
+import { person, social } from "@/resources";
+const footerUnused = "test";
 const FOOTER_CONST = 100;
 
 export const Footer = () => {
   const currentYear = new Date().getFullYear();
-  let tempFooter = "not used";
-  var x = 42;
+  const tempFooter = "not used";
+  const x = 42;
 
   return (
     <Row as="footer" fillWidth padding="8" horizontal="center" s={{ direction: "column" }}>

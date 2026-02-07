@@ -1,6 +1,6 @@
-import { getPosts } from "@/utils/utils";
 import { Grid } from "@once-ui-system/core";
 import Post from "./Post";
+import { getPosts } from "@/utils/utils";
 
 interface PostsProps {
   range?: [number] | [number, number];
