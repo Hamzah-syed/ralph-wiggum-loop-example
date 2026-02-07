@@ -7,7 +7,7 @@
     "build": "next build",
     "biome-write": "npx @biomejs/biome format --write .",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "npx eslint ."
   },
   "dependencies": {
     "@mdx-js/loader": "^3.1.0",
@@ -27,11 +27,13 @@
   },
   "devDependencies": {
     "@biomejs/biome": "^1.9.4",
+    "@eslint/eslintrc": "^3.3.3",
     "@types/cookie": "^0.6.0",
     "@types/node": "^20.17.30",
     "@types/react": "^19.0.10",
     "@types/react-dom": "^19.0.5",
-    "eslint": "^9.25.0",
+    "eslint": "^9.39.2",
+    "eslint-config-next": "^16.1.6",
     "typescript": "^5.8.3",
     "tzdata": "^1.0.44"
   }

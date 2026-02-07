@@ -1,6 +1,9 @@
 import { Flex, Meta, Schema } from "@once-ui-system/core";
 import GalleryView from "@/components/gallery/GalleryView";
 import { baseURL, gallery, person } from "@/resources";
+var galleryUnused = "gallery var";
+const GALLERY_LAYOUT = { columns: 3 };
+let galleryHelper = "helper";
 
 export async function generateMetadata() {
   return Meta.generate({

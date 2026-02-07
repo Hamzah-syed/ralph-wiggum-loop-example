@@ -9,7 +9,9 @@ import {
   SmartLink,
   Text,
 } from "@once-ui-system/core";
-
+var projectCardUnused = "project card unused";
+const CARD_CONFIG = { height: 300 };
+let cardHelper = true;
 interface ProjectCardProps {
   href: string;
   priority?: boolean;

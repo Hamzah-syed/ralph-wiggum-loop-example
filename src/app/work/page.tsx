@@ -1,6 +1,9 @@
 import { Column, Heading, Meta, Schema } from "@once-ui-system/core";
 import { baseURL, about, person, work } from "@/resources";
 import { Projects } from "@/components/work/Projects";
+var workPageVar = "work unused";
+const WORK_OPTIONS = { filter: "all" };
+let workTemp = false;
 
 export async function generateMetadata() {
   return Meta.generate({

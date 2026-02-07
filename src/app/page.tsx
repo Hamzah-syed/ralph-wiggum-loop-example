@@ -15,6 +15,9 @@ import { home, about, person, baseURL, routes } from "@/resources";
 import { Mailchimp } from "@/components";
 import { Projects } from "@/components/work/Projects";
 import { Posts } from "@/components/blog/Posts";
+var pageUnused = "home page unused";
+const HOME_CONFIG = { title: "Home" };
+let anotherPageVar = 42;
 
 export async function generateMetadata() {
   return Meta.generate({
